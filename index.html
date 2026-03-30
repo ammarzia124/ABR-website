@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABR Organization | Trust & Growth</title>
+    
+    <!-- Google Fonts: Poppins (Body) and Outfit (Headings) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons for modern, sharp UI elements -->
+    <!-- Phosphor Icons for modern, sharp UI elements -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- AOS CSS for scroll animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Swiper CSS for modern carousels -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"/>
+
+    <!-- ABR Logo Favicon -->
+    <link rel="icon" type="image/jpeg" href="abr-logo.jpg">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Sticky Navigation -->
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <!-- ABR Real Logo Image -->
+                <img src="abr-logo.jpg" alt="ABR Logo" class="nav-logo-img">
+            </a>
+            
+            <nav class="main-nav">
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#" class="nav-link nav-volunteer-link" onclick="document.getElementById('open-volunteer-modal').click(); return false;">Volunteer</a></li>
+                    <li><a href="#contact-us" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="header-actions">
+                    <button id="theme-toggle" class="icon-btn" aria-label="Toggle Dark Mode">
+                        <i class="ph-duotone ph-moon"></i>
+                    </button>
+                    <button id="open-support-modal" class="btn btn-primary cta-btn">Support Us</button>
+                </div>
+            </nav>
+
+            <!-- Mobile Hamburger Button -->
+            <button class="menu-toggle" aria-label="Toggle navigation">
+                <i class="ph-duotone ph-list"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero bg-navy">
+            <div class="container hero-content" data-aos="fade-up" data-aos-duration="1000">
+                <h1 class="hero-title">Empowering Communities, <br><span class="text-gradient">Driving <span id="typed-output"></span></span></h1>
+                <p class="hero-subtitle">ABR bridges the gap between structured academic principles and pragmatic corporate impact, delivering solutions that matter.</p>
+                <div class="hero-actions">
+                    <button id="open-volunteer-modal" class="btn btn-primary">Become a Volunteer</button>
+                    <a href="#projects" class="btn btn-outline-light">View Projects</a>
+                </div>
+            </div>
+            <!-- Decorative overlay pattern or image could go here -->
+            <div class="hero-overlay"></div>
+        </section>
+
+        <!-- Organization Overview -->
+        <section id="about" class="overview section-padding">
+            <div class="container">
+                <div class="section-header text-center" data-aos="fade-up">
+                    <span class="section-tag">About Us</span>
+                    <h2 class="section-title">Academic Structure. Corporate Execution.</h2>
+                </div>
+                
+                <div class="grid-3-col overview-cards">
+                    <div class="card info-card tilt-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="card-icon">
+                            <i class="ph-duotone ph-eye"></i>
+                        </div>
+                        <h3>Our Vision</h3>
+                        <p>To be the premier catalyst for sustainable educational and community development, recognized for unparalleled structural integrity and measurable impact.</p>
+                    </div>
+                    <div class="card info-card tilt-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="card-icon">
+                            <i class="ph-duotone ph-target"></i>
+                        </div>
+                        <h3>Our Mission</h3>
+                        <p>We leverage rigorous academic methodologies and efficient corporate operational models to deploy and scale community-enhancing projects globally.</p>
+                    </div>
+                    <div class="card info-card tilt-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="card-icon">
+                            <i class="ph-duotone ph-star"></i>
+                        </div>
+                        <h3>Core Values</h3>
+                        <p>Integrity, Accountability, Continuous Learning, and Purpose-Driven Innovation form the bedrock of every initiative we undertake.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project Showcase -->
+        <section id="projects" class="projects section-padding bg-light-gray">
+            <div class="container">
+                <div class="section-header text-center" data-aos="fade-up">
+                    <span class="section-tag">Initiatives</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                </div>
+
+                <div class="grid-3-col project-grid project-grid-extended">
+                    <!-- Project 1: Climate Awareness Session (REAL - from LinkedIn) -->
+                    <article class="card project-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Climate Change Awareness Session">
+                            <span class="project-badge">Active</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Climate Change Awareness</h3>
+                            <p class="project-desc">Hosted a Climate Change Awareness Session at School Donatello in partnership with the British Council, WaterAid & PYLI — 41 participants, tree planting, waste recycling & water conservation drives.</p>
+                            <a href="https://www.linkedin.com/posts/alliance-for-basic-rights-abr_abr-schooldonatello-pyli-activity-7437870772628402176-odr-" target="_blank" class="btn-link">View on LinkedIn <i class="ph ph-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: Leadership Training (REAL - from LinkedIn) -->
+                    <article class="card project-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Leadership Management Skills Training Peshawar">
+                            <span class="project-badge">Completed</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Leadership Management Training — Peshawar</h3>
+                            <p class="project-desc">5-day Leadership Management Skills Training (LMST) in Peshawar under the BeST: Beyond Survival initiative, in collaboration with HRDC, SRSP, and supported by the Dutch Ministry of Foreign Affairs.</p>
+                            <a href="https://www.linkedin.com/posts/alliance-for-basic-rights-abr_abr-allianceforbasicrights-leadershipexcellence-activity-7435355428416475136-WnhH" target="_blank" class="btn-link">View on LinkedIn <i class="ph ph-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- Project 3: Education Webinar Series (REAL - from LinkedIn) -->
+                    <article class="card project-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Educational Webinar Series">
+                            <span class="project-badge">Active</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Educational Webinar Series (DevBazm)</h3>
+                            <p class="project-desc">ABR partnered with DevBazm for the Bazm Book Webinar Series — building a learning community through educational webinars, knowledge sharing, and student skill development workshops.</p>
+                            <a href="https://www.linkedin.com/posts/alliance-for-basic-rights-abr_growthmindset-studentcommunity-lifelonglearning-activity-7438828174978883584-0j6Q" target="_blank" class="btn-link">View on LinkedIn <i class="ph ph-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- Project 4: Women Entrepreneurship -->
+                    <article class="card project-card" data-aos="fade-up" data-aos-delay="400">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1573164574572-cb89e39749b4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Women Entrepreneurship Programme">
+                            <span class="project-badge">Ongoing</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Women Entrepreneurship Programme</h3>
+                            <p class="project-desc">Empowering female founders with capital access, structured mentorship, and business resources to build sustainable enterprises and create local employment opportunities.</p>
+                            <a href="https://www.instagram.com/alliance_for_basic_rights27" target="_blank" class="btn-link">Follow Updates <i class="ph ph-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- Project 5: STEM Education for Orphans -->
+                    <article class="card project-card tilt-card" data-aos="fade-up" data-aos-delay="500">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="STEM Education for Orphan Children">
+                            <span class="project-badge">Ongoing</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">STEM Education for Orphan & Street Children</h3>
+                            <p class="project-desc">Providing free, high-quality STEM education — Science, Technology, Engineering & Mathematics — to Pakistan's most vulnerable youth, creating safe learning environments and pathways out of poverty.</p>
+                            <a href="https://www.instagram.com/alliance_for_basic_rights27" target="_blank" class="btn-link">Follow Updates <i class="ph ph-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Impact Stories Carousel (Swiper.js) -->
+        <section id="impact" class="impact-section section-padding">
+            <div class="container">
+                <div class="section-header text-center" data-aos="fade-up">
+                    <span class="section-tag">Real Impact</span>
+                    <h2 class="section-title">Stories from the Community</h2>
+                </div>
+
+                <!-- Swiper main container -->
+                <div class="swiper impact-swiper" data-aos="fade-in" data-aos-delay="200">
+                    <div class="swiper-wrapper">
+                        <!-- Slide 1 -->
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="quote-icon"><i class="ph-fill ph-quotes"></i></div>
+                                <p class="testimonial-text">"The STEM education program fundamentally changed my path. Having access to high-quality code bootcamps gave me the skills to secure a junior developer role and support my family."</p>
+                                <div class="testimonial-author">
+                                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="David M.">
+                                    <div>
+                                        <h4>David M.</h4>
+                                        <span>Tech Innovation Graduate</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Slide 2 -->
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="quote-icon"><i class="ph-fill ph-quotes"></i></div>
+                                <p class="testimonial-text">"Thanks to ABR's mentorship and micro-grants, my small textile business scaled rapidly. We went from employing just myself to hiring six women from my community."</p>
+                                <div class="testimonial-author">
+                                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Sarah J.">
+                                    <div>
+                                        <h4>Sarah J.</h4>
+                                        <span>Female Entrepreneur Program</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 3 -->
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="quote-icon"><i class="ph-fill ph-quotes"></i></div>
+                                <p class="testimonial-text">"The vocational training facility provided hands-on expertise with modern renewable energy hardware. I now run local solar installations across three villages."</p>
+                                <div class="testimonial-author">
+                                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Michael T.">
+                                    <div>
+                                        <h4>Michael T.</h4>
+                                        <span>Climate Action Partner</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Add Pagination -->
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Stats -->
+        <section class="stats section-padding bg-navy text-white text-center" data-aos="fade-in">
+            <div class="container">
+                <div class="grid-3-col stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-number-wrapper">
+                            <span class="stat-number" data-target="50">0</span>
+                            <span class="stat-plus">+</span>
+                        </div>
+                        <div class="stat-label">Projects Completed</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number-wrapper">
+                            <span class="stat-number" data-target="50">0</span>
+                            <span class="stat-plus">+</span>
+                        </div>
+                        <div class="stat-label">Active Volunteers</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number-wrapper">
+                            <span class="stat-number" data-target="50">0</span>
+                            <span class="stat-plus">+</span>
+                        </div>
+                        <div class="stat-label">Communities Served</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Make an Impact - Donation CTA -->
+        <section class="donate-section section-padding bg-emerald text-white">
+            <div class="container donate-container" data-aos="zoom-in">
+                <div class="donate-content">
+                    <h2>Fuel the Change You Want to See</h2>
+                    <p>Every contribution directly scales our STEM education, vocational training, and entrepreneurship programs. Join us in building sustainable corporate solutions for community needs.</p>
+                    
+                    <!-- Live API Currency Widget -->
+                    <div class="currency-widget card">
+                        <h4><i class="ph-duotone ph-globe"></i> Global Impact Calculator</h4>
+                        <div class="currency-converter">
+                            <div class="calc-group">
+                                <label>Donation Base (USD)</label>
+                                <input type="number" id="base-usd" value="100" min="1">
+                            </div>
+                            <i class="ph-bold ph-arrows-left-right calc-icon"></i>
+                            <div class="calc-group">
+                                <label>Your Local Currency</label>
+                                <select id="target-currency">
+                                    <option value="EUR">Euro (€)</option>
+                                    <option value="GBP">British Pound (£)</option>
+                                    <option value="CAD">Canadian Dollar (C$)</option>
+                                    <option value="AUD">Australian Dollar (A$)</option>
+                                    <option value="JPY">Japanese Yen (¥)</option>
+                                    <option value="INR">Indian Rupee (₹)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <p class="calc-result">Loading live exchange rate <i class="ph ph-spinner ph-spin"></i></p>
+                    </div>
+                </div>
+                <div class="donate-actions">
+                    <a href="#contact-us" class="btn btn-primary" style="background-color: var(--clr-navy); color: var(--clr-white);">Make a Donation</a>
+                    <a href="#projects" class="btn btn-outline-light">See Where It Goes</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dedicated Contact Us Section -->
+        <section id="contact-us" class="contact-section section-padding bg-light-gray">
+            <div class="container">
+                <div class="section-header text-center" data-aos="fade-up">
+                    <span class="section-tag">Get In Touch</span>
+                    <h2 class="section-title">Partner With ABR</h2>
+                </div>
+                
+                <div class="contact-grid">
+                    <div class="contact-info" data-aos="fade-right">
+                        <h3>Let's Build Together</h3>
+                        <p>Whether you're looking to donate, partner on a specific STEM initiative, or explore CSR opportunities, our team is ready to connect.</p>
+                        
+                        <div class="contact-methods">
+                            <div class="contact-method">
+                                <div class="contact-icon"><i class="ph-duotone ph-map-pin"></i></div>
+                                <div>
+                                    <h4>Headquarters</h4>
+                                    <p>123 Corporate Education Blvd<br>Suite 400, Global City 10012</p>
+                                </div>
+                            </div>
+                            <div class="contact-method">
+                                <div class="contact-icon"><i class="ph-duotone ph-phone"></i></div>
+                                <div>
+                                    <h4>Direct Line</h4>
+                                    <p>+1 (555) 123-4567</p>
+                                </div>
+                            </div>
+                            <div class="contact-method">
+                                <div class="contact-icon"><i class="ph-duotone ph-envelope-simple"></i></div>
+                                <div>
+                                    <h4>Email Us</h4>
+                                    <p>partnerships@abr-org.com</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-wrapper card" data-aos="fade-left">
+                        <form id="general-contact-form" class="general-contact-form">
+                            <div class="form-group">
+                                <label for="contact_name">Name</label>
+                                <input type="text" id="contact_name" required placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="contact_email">Email</label>
+                                <input type="email" id="contact_email" required placeholder="john@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="contact_subject">Subject</label>
+                                <input type="text" id="contact_subject" required placeholder="Partnership Inquiry">
+                            </div>
+                            <div class="form-group">
+                                <label for="contact_message">Message</label>
+                                <textarea id="contact_message" rows="4" required placeholder="How can we collaborate?"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message <i class="ph ph-paper-plane-right"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Functional Footer -->
+    <footer id="contact" class="site-footer bg-navy">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo text-white">
+                    <!-- ABR Real Logo Image -->
+                    <img src="abr-logo.jpg" alt="ABR Logo" class="footer-logo-img">
+                </a>
+                <p class="footer-desc">Bridging academic principles with corporate execution to drive sustainable community growth.</p>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/company/alliance-for-basic-rights-abr/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="ph-fill ph-linkedin-logo"></i></a>
+                    <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="ph-fill ph-facebook-logo"></i></a>
+                    <a href="https://wa.me/" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="ph-fill ph-whatsapp-logo"></i></a>
+                    <a href="https://www.instagram.com/alliance_for_basic_rights27" target="_blank" rel="noopener" aria-label="Instagram"><i class="ph-fill ph-instagram-logo"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4 class="footer-heading">Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#projects">Our Projects</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#">Financial Reports</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-newsletter">
+                <h4 class="footer-heading">Join The Movement</h4>
+                <p>Stay informed about our latest initiatives across education, climate, and tech.</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault();">
+                    <input type="email" placeholder="Corporate email address" required aria-label="Email Address">
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2026 ABR Organization. All rights reserved.</p>
+            <div class="legal-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Full Page Volunteer Modal -->
+    <div id="volunteer-modal" class="modal-overlay" aria-hidden="true" role="dialog">
+        <div class="modal-content">
+            <button id="close-modal" class="modal-close" aria-label="Close modal"><i class="ph ph-x"></i></button>
+            <div class="modal-header">
+                <h2>Become a Volunteer</h2>
+                <p>Join ABR to create sustainable academic and corporate impact across our 5 core pillars.</p>
+            </div>
+            
+            <!-- EmailJS Integrated Full Form -->
+            <form id="volunteer-form-full" class="full-volunteer-form">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="full_name">Full Name</label>
+                        <input type="text" id="full_name" name="user_name" placeholder="Jane Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email_address">Email Address</label>
+                        <input type="email" id="email_address" name="user_email" placeholder="jane@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone_number">Phone Number (Optional)</label>
+                        <input type="tel" id="phone_number" name="user_phone" placeholder="+1 (555) 000-0000">
+                    </div>
+                    <div class="form-group">
+                        <label for="interest_area">Area of Interest</label>
+                        <select id="interest_area" name="interest_area" required>
+                            <option value="" disabled selected>Select an Initiative...</option>
+                            <option value="Vocational Training">Vocational Training</option>
+                            <option value="Women Entrepreneurship">Women Entrepreneurship</option>
+                            <option value="Orphan Education">Orphan & Street Child Education</option>
+                            <option value="Climate Action">Climate Action</option>
+                            <option value="Tech Innovation">Tech Innovation</option>
+                            <option value="General Support">General Support / Operations</option>
+                        </select>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="user_message">Why do you want to join us?</label>
+                        <textarea id="user_message" name="user_message" rows="4" placeholder="Briefly share your background or motivation..." required></textarea>
+                    </div>
+                </div>
+                
+                <button type="submit" class="btn btn-primary submit-full-btn" id="submit-full-btn">Submit Application <i class="ph ph-paper-plane-right"></i></button>
+                <p id="full-form-status" class="form-status"></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Support Us Modal -->
+    <div id="support-modal" class="modal-overlay" aria-hidden="true" role="dialog">
+        <div class="modal-content">
+            <button id="close-support-modal" class="modal-close" aria-label="Close modal"><i class="ph ph-x"></i></button>
+            <div class="modal-header">
+                <h2>Support ABR's Mission</h2>
+                <p>Your support directly funds STEM education, climate action, and community empowerment programs across Pakistan.</p>
+            </div>
+
+            <!-- Support / Donation Form -->
+            <form id="support-form" class="full-volunteer-form">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="support_name">Full Name</label>
+                        <input type="text" id="support_name" name="support_name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="support_email">Email Address</label>
+                        <input type="email" id="support_email" name="support_email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="support_type">How Would You Like to Support?</label>
+                        <select id="support_type" name="support_type" required>
+                            <option value="" disabled selected>Select support type...</option>
+                            <option value="Financial Donation">Financial Donation</option>
+                            <option value="Corporate Sponsorship">Corporate Sponsorship</option>
+                            <option value="In-Kind Donation">In-Kind Donation (supplies, equipment)</option>
+                            <option value="Partnership / CSR">Partnership / CSR Collaboration</option>
+                            <option value="Grant / Funding">Grant or Funding Opportunity</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="support_amount">Estimated Amount (USD, optional)</label>
+                        <input type="text" id="support_amount" name="support_amount" placeholder="e.g. $100 or 'To Discuss'">
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="support_message">Tell Us More</label>
+                        <textarea id="support_message" name="support_message" rows="4" placeholder="Share your interest or how you'd like to make an impact..." required></textarea>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary submit-full-btn" id="submit-support-btn">
+                    Send My Support <i class="ph ph-heart"></i>
+                </button>
+                <p id="support-form-status" class="form-status"></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- External Scripts for UI Libraries -->
+    
+    <!-- AOS Animate On Scroll -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Swiper JS carousel -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    
+    <!-- Typed.js -> Dynamic Typing Effect -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    
+    <!-- Vanilla Tilt.js -> Premium 3D Hover Effects -->
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script type="text/javascript">
+        (function() {
+            // Initialize EmailJS with your Public Key from emailjs.com dashboard
+            emailjs.init("YOUR_EMAILJS_PUBLIC_KEY");
+        })();
+        
+        // Initialize AOS animations
+        document.addEventListener('DOMContentLoaded', function() {
+            AOS.init({
+                once: true, // whether animation should happen only once - while scrolling down
+                offset: 50, // offset (in px) from the original trigger point
+                duration: 800, // values from 0 to 3000, with step 50ms
+                easing: 'ease-out-cubic', // default easing for AOS animations
+            });
+
+            // Initialize Swiper for testimonials
+            const swiper = new Swiper('.impact-swiper', {
+                slidesPerView: 1,
+                spaceBetween: 30,
+                loop: true,
+                autoplay: {
+                    delay: 5000,
+                    disableOnInteraction: false,
+                },
+                pagination: {
+                    el: '.swiper-pagination',
+                    clickable: true,
+                },
+                breakpoints: {
+                    768: {
+                        slidesPerView: 2,
+                    },
+                    1024: {
+                        slidesPerView: 3,
+                    }
+                }
+            });
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
