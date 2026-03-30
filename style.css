@@ -474,6 +474,13 @@ h2.section-title {
     overflow: hidden;
     display: flex;
     flex-direction: column;
+    cursor: pointer;
+}
+
+.project-card:focus {
+    outline: 3px solid var(--clr-emerald);
+    outline-offset: 3px;
+    cursor: pointer;
 }
 
 .project-image {
